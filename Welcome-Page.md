@@ -1,0 +1,2 @@
+## This is the welcome screen with the 'Actions' dropdown menu expanded. This screen is only visible when you first boot the program.
+![](https://github.com/ChiefPineapple/WinCon-Updater-Tool/blob/main/Home%20Dropdown.png)
