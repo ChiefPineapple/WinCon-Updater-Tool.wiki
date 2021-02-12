@@ -1,5 +1,5 @@
 ## This is the main view of Update Prices Page
 ### Just like on the update quantities page, you are able to select a game and then a desired set before creating the file. Then fill out the settings for minimum price and the difference between market + direct prices at which to flag for possible errors. Clicking save as will create the price file.
-![](https://github.com/ChiefPineapple/WinCon-Updater-Tool/blob/main/Update%20Prices.png)
+![](https://github.com/ChiefPineapple/WinCon-Updater-Tool/blob/main/Update%20Prices%201.png)
 ## This is the second page viewable after clicking save, if there are cards that cannot be priced due to no available prices or a difference greater than the specified limit. It shows the priced cards, unpriced cards, and available price information. Simply enter the desired price and hit enter to move it to the saved list. You can edit cards on the saved list or clear out the price and hit enter to remove it from the file.
 ![](https://github.com/ChiefPineapple/WinCon-Updater-Tool/blob/main/Price%20Update%20Screen%202.png)
